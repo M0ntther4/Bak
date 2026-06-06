@@ -1,0 +1,63 @@
+body{
+    background-color: #F4EBDD;
+    color: #5A3B28;
+    font-family:cursive;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+main{
+    flex: 1;
+}
+header{
+    background-color: #DCC9AE;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+footer{
+    margin-top: auto;
+}
+.box{
+    border: 5px solid;
+    margin: 20px auto;
+    height: auto;
+    width: 750px;
+    padding: 20px;
+}
+#ulMeal{
+    border-style: double;
+    border-width: 8px;
+    background-color: #E8D2B8;
+    border-radius: 10px;
+    width: 350px;
+    margin: 15px auto;
+    box-shadow: 8px 6px;
+}
+#ulDrink{
+    border-style: double;
+    border-width: 8px;
+    background-color: #E8D2B8;
+    border-radius: 10px;
+    width: 350px;
+    margin: 15px auto;
+    box-shadow: 8px 6px
+    
+}
+
+#img1{
+    float: left;
+    
+}
+#img2{
+    float: right;
+}
+
+
+.music-btn{
+    border-radius: 20px;
+    padding: 10px 20px;
+    border: none;
+    background-color: pink;
+    cursor: pointer;
+}
+
